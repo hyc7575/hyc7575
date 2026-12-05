@@ -6,7 +6,7 @@
 #### 하는 일
 - 서비스 웹 프론트엔드 개발 (Next.js · Vue)
 - SEO·성능(LCP) 측정과 개선, 트래킹 이벤트 설계
-- Spring Boot 백엔드: 재고 동시성, 인증(JWT), 이미지 업로드 설계
+- 백엔드 API 개발 (Node.js · Express · NestJS, Spring Boot)
 - AI 도구를 활용한 개발 흐름 구축 (Claude Code, 에이전트 오케스트레이션)
 
 #### 기술 스택
@@ -19,11 +19,14 @@
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 
 **Backend**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
 
 **Tools**
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
