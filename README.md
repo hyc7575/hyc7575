@@ -1,13 +1,14 @@
-### 안녕하세요, 전근혁입니다 👋
+## 전근혁
 
-**Product Engineer** · 사용자 흐름을 잇는 개발자입니다.
-웹 프론트엔드를 중심으로 일하며, 화면 뒤의 API와 데이터 설계까지 함께 봅니다.
+Product Engineer. 사용자 흐름을 잇는 개발자입니다.
+프론트엔드 개발을 주로 하고, 필요하면 API도 직접 만듭니다.
 
 #### 하는 일
-- 서비스 웹 프론트엔드 개발 (Next.js · Vue)
-- SEO·성능(LCP) 측정과 개선, 트래킹 이벤트 설계
-- 백엔드 API 개발 (Node.js · Express · NestJS, Spring Boot)
-- AI 도구를 활용한 개발 흐름 구축 (Claude Code, 에이전트 오케스트레이션)
+- Next.js, Vue로 서비스 화면 개발
+- 검색 노출(SEO)과 페이지 속도 개선
+- GA, GTM으로 사용자 행동 트래킹 설계
+- Node.js(Express, NestJS), Spring Boot로 API 개발
+- Claude Code로 반복 작업 자동화
 
 #### 기술 스택
 | 분야 | 기술 |
@@ -19,6 +20,6 @@
 | **Analytics & Monitoring** | ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white) ![Google Tag Manager](https://img.shields.io/badge/Google_Tag_Manager-246FDB?style=flat-square&logo=googletagmanager&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) |
 | **CI/CD** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
-#### Contact
+#### 연락처
 - Portfolio: [keunhyeok.site](https://keunhyeok.site)
 - Email: [jeonjeon2429@gmail.com](mailto:jeonjeon2429@gmail.com)
